@@ -674,7 +674,13 @@
                         <a data-nav="" href="#class11">11 клас</a>
                     </div>
                 </div>
-                <a data-nav="" href="#students">Для учнів</a>
+                <div class="dropdown" id="studentsDrop">
+                    <a>Для учнів ▾</a>
+                    <div class="dropdown-content">
+                        <a data-nav="" href="#students">Для учнів</a>
+                        <a data-nav="" href="#methodical-zfpo">Методичні матеріали для ЗФПО</a>
+                    </div>
+                </div>
                 <a data-nav="" href="#parents">Для батьків</a>
                 <a data-nav="" href="#projects">Проєкти</a>
 <div class="dropdown">
@@ -2660,7 +2666,376 @@
             <p>Для ефективного засвоєння програми рекомендується будувати навчання на основі наскрізних професійних завдань. Наприклад, під час вивчення макросів здобувачі освіти створюють автоматизований журнал реєстрації викликів, а в межах модуля з кібергігієни налаштовують захист цього журналу від несанкціонованого доступу. Так знання з різних тем об’єднуються в єдиний практичний сценарій.</p>
           </div>
         </section>
+<section data-section="" id="methodical-zfpo" class="zfpo-page">
 
+    <style>
+        #methodical-zfpo {
+            --zfpo-accent: #8b5cf6;
+            --zfpo-accent2: #06b6d4;
+            padding: 30px 0;
+        }
+
+        #methodical-zfpo .zfpo-intro {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        #methodical-zfpo .zfpo-intro h2 {
+            margin-bottom: 12px;
+        }
+
+        #methodical-zfpo .zfpo-intro p {
+            max-width: 850px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        #methodical-zfpo .zfpo-resources {
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+
+        #methodical-zfpo .zfpo-resource {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            align-items: center;
+            gap: 25px;
+            padding: 22px;
+            border: 1px solid rgba(139, 92, 246, 0.18);
+            border-radius: 18px;
+            background: var(--card-bg, rgba(255,255,255,0.04));
+            transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        #methodical-zfpo .zfpo-resource:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+        }
+
+        /* Однаковий розмір області для всіх зображень */
+        #methodical-zfpo .zfpo-resource-image-wrap {
+            width: 100%;
+            height: 190px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            overflow: hidden;
+            border-radius: 12px;
+            background: rgba(127, 127, 127, 0.06);
+        }
+
+        #methodical-zfpo .zfpo-resource-image {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: center;
+        }
+
+        #methodical-zfpo .zfpo-resource-content h3 {
+            margin: 0 0 12px;
+            font-size: 21px;
+            line-height: 1.35;
+        }
+
+        #methodical-zfpo .zfpo-resource-content p {
+            margin: 0 0 18px;
+            line-height: 1.65;
+        }
+
+
+        @media (max-width: 700px) {
+            #methodical-zfpo .zfpo-resource {
+                grid-template-columns: 1fr;
+                gap: 18px;
+                padding: 16px;
+            }
+
+            #methodical-zfpo .zfpo-resource-image-wrap {
+                height: 200px;
+            }
+
+            #methodical-zfpo .zfpo-resource-content h3 {
+                font-size: 19px;
+            }
+        }
+    </style>
+
+    <div class="zfpo-intro">
+        <h2>Методичні матеріали для ЗФПО</h2>
+        <p>
+            Добірка цифрових освітніх ресурсів, які можна використовувати
+            під час викладання інформатики та професійно-орієнтованих дисциплін
+            у закладах фахової передвищої освіти.
+        </p>
+    </div>
+
+    <div class="zfpo-resources">
+
+        <!-- 1. MDN -->
+        <article class="zfpo-resource reveal">
+            <div class="zfpo-resource-image-wrap">
+                <img class="zfpo-resource-image"
+                     src="img/MDN.png"
+                     alt="MDN Web Docs"
+                     loading="lazy">
+            </div>
+            <div class="zfpo-resource-content">
+                <h3>MDN Web Docs</h3>
+                <p>
+                    MDN Web Docs — відкрита документація та інтерактивний довідник із вебтехнологій,
+                    що містить матеріали з HTML5, CSS3, JavaScript і веббезпеки. Ресурс допомагає
+                    студентам знаходити пояснення, приклади коду та рекомендації щодо використання
+                    сучасних вебстандартів. У навчальному процесі його доцільно застосовувати під час
+                    лабораторних занять із веброзробки: викладач може добирати статті відповідно
+                    до теми роботи, а для студентів 1–2 курсів — формувати добірки матеріалів
+                    і двомовний мініглосарій основних термінів. Ресурс підтримує формування
+                    компетентностей із розроблення та супроводу програмного забезпечення.
+                </p>
+                <a class="btn btn-primary" href="https://developer.mozilla.org/"
+                   target="_blank" rel="noopener noreferrer">Перейти за посиланням</a>
+            </div>
+        </article>
+
+        <!-- 2. Python Tutor -->
+        <article class="zfpo-resource reveal">
+            <div class="zfpo-resource-image-wrap">
+                <img class="zfpo-resource-image"
+                     src="img/PyTutor.png"
+                     alt="Python Tutor"
+                     loading="lazy">
+            </div>
+            <div class="zfpo-resource-content">
+                <h3>Python Tutor</h3>
+                <p>
+                    Python Tutor — інтерактивний вебінструмент для покрокової візуалізації
+                    виконання програмного коду. Він дає змогу простежити зміну значень змінних,
+                    роботу об’єктів у пам’яті та стеку викликів; підтримує, зокрема, Python,
+                    JavaScript, C++ і Java. Ресурс особливо корисний під час пояснення циклів,
+                    функцій, рекурсії, посилань і принципів об’єктноорієнтованого програмування.
+                    На лабораторних заняттях викладач може запропонувати студентам прогнозувати
+                    результат виконання фрагмента коду, а потім перевіряти свої припущення
+                    за допомогою покрокового перегляду.
+                </p>
+                <a class="btn btn-primary" href="https://pythontutor.com/"
+                   target="_blank" rel="noopener noreferrer">Перейти за посиланням</a>
+
+            </div>
+        </article>
+
+        <!-- 3. SQLite Online -->
+        <article class="zfpo-resource reveal">
+            <div class="zfpo-resource-image-wrap">
+                <img class="zfpo-resource-image"
+                     src="img/SQLOnline.png"
+                     alt="SQLite Online"
+                     loading="lazy">
+            </div>
+            <div class="zfpo-resource-content">
+                <h3>SQLite Online</h3>
+                <p>
+                    SQLite Online — вебсервіс для роботи з базами даних без необхідності
+                    встановлення додаткового програмного забезпечення. Сервіс підтримує роботу
+                    з SQLite, PostgreSQL і MySQL та підходить для відпрацювання операцій
+                    створення структури бази даних, вибірки, об’єднання таблиць і групування
+                    даних. У ЗФПО ресурс можна використовувати на практичних і лабораторних
+                    заняттях із баз даних. Для диференціації завдань викладач може підготувати
+                    готові SQL-дампи та запропонувати студентам виконувати завдання базового,
+                    середнього й підвищеного рівнів.
+                </p>
+                <a class="btn btn-primary" href="https://sqliteonline.com/"
+                   target="_blank" rel="noopener noreferrer">Перейти за посиланням</a>
+
+            </div>
+        </article>
+
+        <!-- 4. Learn Git Branching -->
+        <article class="zfpo-resource reveal">
+            <div class="zfpo-resource-image-wrap">
+                <img class="zfpo-resource-image"
+                     src="img/GitBranch.png"
+                     alt="Learn Git Branching"
+                     loading="lazy">
+            </div>
+            <div class="zfpo-resource-content">
+                <h3>Learn Git Branching</h3>
+                <p>
+                    Learn Git Branching — інтерактивний навчальний тренажер, який у наочній
+                    ігровій формі пояснює принципи роботи системи контролю версій Git.
+                    За допомогою візуалізації студент може досліджувати коміти, гілки, злиття
+                    та перебазування, виконуючи команди й одразу спостерігаючи за змінами
+                    в історії репозиторію. Ресурс доцільно використовувати перед командною
+                    роботою з GitHub або під час вивчення основ командної розробки.
+                    Послідовне проходження вправ допомагає закріпити практичні навички
+                    роботи з гілками та підготуватися до виконання спільних навчальних проєктів.
+                </p>
+                <a class="btn btn-primary" href="https://learngitbranching.js.org/"
+                   target="_blank" rel="noopener noreferrer">Перейти за посиланням</a>
+
+            </div>
+        </article>
+
+        <!-- 5. GitHub Education -->
+        <article class="zfpo-resource reveal">
+            <div class="zfpo-resource-image-wrap">
+                <img class="zfpo-resource-image"
+                     src="img/GitEdu.png"
+                     alt="GitHub Education"
+                     loading="lazy">
+            </div>
+            <div class="zfpo-resource-content">
+                <h3>GitHub Education</h3>
+                <p>
+                    GitHub Education — освітній напрям платформи GitHub, що надає навчальні
+                    можливості та інструменти для студентів і викладачів. GitHub можна
+                    використовувати для зберігання програмного коду, ведення історії змін,
+                    спільної роботи над проєктами та ознайомлення з практиками командної
+                    розробки. Під час занять студенти можуть створювати власні репозиторії,
+                    завантажувати результати лабораторних робіт, працювати з гілками та
+                    переглядати зміни, внесені іншими учасниками. Це сприяє формуванню
+                    навичок командної взаємодії та організації процесу розроблення програмного
+                    забезпечення.
+                </p>
+                <a class="btn btn-primary" href="https://education.github.com/"
+                   target="_blank" rel="noopener noreferrer">Перейти за посиланням</a>
+
+            </div>
+        </article>
+
+        <!-- 6. diagrams.net -->
+        <article class="zfpo-resource reveal">
+            <div class="zfpo-resource-image-wrap">
+                <img class="zfpo-resource-image"
+                     src="img/DrawIO.png"
+                     alt="diagrams.net"
+                     loading="lazy">
+            </div>
+            <div class="zfpo-resource-content">
+                <h3>diagrams.net (draw.io)</h3>
+                <p>
+                    diagrams.net — онлайн-інструмент для створення блок-схем, діаграм,
+                    структур баз даних, UML-діаграм і схем взаємодії компонентів програмного
+                    забезпечення. Ресурс дає змогу візуально представляти алгоритми,
+                    архітектуру програм та зв’язки між окремими елементами системи.
+                    У ЗФПО його можна використовувати під час вивчення алгоритмізації,
+                    проєктування програмного забезпечення та баз даних. Студенти можуть
+                    створювати схеми до власних програмних проєктів, а викладач — оцінювати
+                    правильність структури та логіку запропонованих рішень.
+                </p>
+                <a class="btn btn-primary" href="https://app.diagrams.net/"
+                   target="_blank" rel="noopener noreferrer">Перейти за посиланням</a>
+
+            </div>
+        </article>
+
+        <!-- 7. W3Schools -->
+        <article class="zfpo-resource reveal">
+            <div class="zfpo-resource-image-wrap">
+                <img class="zfpo-resource-image"
+                     src="img/w3.png"
+                     alt="W3Schools"
+                     loading="lazy">
+            </div>
+            <div class="zfpo-resource-content">
+                <h3>W3Schools</h3>
+                 <p>
+                    W3Schools — навчальна платформа з інтерактивними прикладами та матеріалами
+                    з HTML, CSS, JavaScript, Python, SQL та інших технологій. Вона дає змогу
+                    вивчати теоретичні відомості, переглядати приклади програмного коду
+                    й одразу перевіряти їх у вбудованому редакторі. Під час практичних занять
+                    ресурс можна використовувати як додатковий довідник, а також для виконання
+                    невеликих вправ із веброзробки та програмування. Викладач може формувати
+                    завдання, у яких студенти мають змінити запропонований приклад і пояснити
+                    отриманий результат.
+                </p>
+                <a class="btn btn-primary" href="https://www.w3schools.com/"
+                   target="_blank" rel="noopener noreferrer">Перейти за посиланням</a>
+
+            </div>
+        </article>
+
+        <!-- 8. Exercism -->
+        <article class="zfpo-resource reveal">
+            <div class="zfpo-resource-image-wrap">
+                <img class="zfpo-resource-image"
+                     src="img/Exterism.png"
+                     alt="Exercism"
+                     loading="lazy">
+            </div>
+            <div class="zfpo-resource-content">
+                <h3>Exercism</h3>
+                <p>
+                    Exercism — платформа для вдосконалення навичок програмування шляхом
+                    виконання практичних завдань різного рівня складності. Вона пропонує
+                    вправи з багатьох мов програмування, зокрема Python, JavaScript, Java,
+                    C++ та інших. Студенти можуть поступово переходити від простих алгоритмічних
+                    задач до складніших завдань, пов’язаних зі структурами даних, обробкою
+                    інформації та побудовою програм. У навчальному процесі ресурс доцільно
+                    використовувати для індивідуальної роботи, закріплення матеріалу
+                    та організації додаткової практики з програмування.
+                </p>
+                <a class="btn btn-primary" href="https://exercism.org/"
+                   target="_blank" rel="noopener noreferrer">Перейти за посиланням</a>
+
+            </div>
+        </article>
+
+        <!-- 9. OWASP Cheat Sheet Series -->
+        <article class="zfpo-resource reveal">
+            <div class="zfpo-resource-image-wrap">
+                <img class="zfpo-resource-image"
+                     src="img/Cheatsheet.png"
+                     alt="OWASP Cheat Sheet Series"
+                     loading="lazy">
+            </div>
+            <div class="zfpo-resource-content">
+                <h3>OWASP Cheat Sheet Series</h3>
+                <p>
+                    OWASP Cheat Sheet Series — добірка практичних рекомендацій із безпечного
+                    розроблення програмного забезпечення та захисту вебзастосунків. Матеріали
+                    містять пояснення типових загроз і способів їх попередження, зокрема
+                    під час роботи з автентифікацією, введенням даних, паролями та базами даних.
+                    Ресурс можна використовувати під час вивчення веббезпеки, розроблення
+                    вебзастосунків і тестування програмних модулів. Для адаптації до навчального
+                    процесу викладач може створити короткі україномовні чек-листи, за якими
+                    студенти перевірятимуть власні вебпроєкти та бази даних на типові помилки безпеки.
+                </p>
+                <a class="btn btn-primary" href="https://cheatsheetseries.owasp.org/"
+                   target="_blank" rel="noopener noreferrer">Перейти за посиланням</a>
+
+            </div>
+        </article>
+
+        <!-- 10. Prometheus -->
+        <article class="zfpo-resource reveal">
+            <div class="zfpo-resource-image-wrap">
+                <img class="zfpo-resource-image"
+                     src="img/Prometheus.png"
+                     alt="Prometheus"
+                     loading="lazy">
+            </div>
+            <div class="zfpo-resource-content">
+                <h3>Prometheus</h3>
+                <p>
+                    Prometheus — україномовна платформа масових відкритих онлайн-курсів,
+                    на якій доступні навчальні матеріали з інформаційних технологій та суміжних
+                    напрямів. Відеолекції, навчальні модулі й тестові завдання можна використовувати
+                    для самостійного опрацювання тем, повторення матеріалу та поглиблення знань
+                    із програмування або тестування програмного забезпечення. У ЗФПО ресурс
+                    доцільно залучати в моделі «перевернутого класу»: студенти попередньо
+                    переглядають рекомендовані матеріали, а аудиторний час присвячується
+                    обговоренню, виконанню практичних завдань і розбору складних питань.
+                </p>
+                <a class="btn btn-primary" href="https://prometheus.org.ua/"
+                   target="_blank" rel="noopener noreferrer">Перейти за посиланням</a>
+
+            </div>
+        </article>
+
+    </div>
+</section>
         <section data-section="" id="ktp">
           <h2 class="section-title reveal">Календарно-тематичне планування (КТП)</h2>
           <div class="tile reveal">
