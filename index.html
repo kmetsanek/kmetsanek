@@ -545,6 +545,32 @@
                 white-space: nowrap;
             }
 
+        /* === Сторінка практики у ЗП(ПТ)О === */
+        .zppto-photo {
+            width: 100%;
+            max-height: 390px;
+            object-fit: cover;
+            display: block;
+            border-radius: 10px;
+        }
+        .zppto-photo-tile { text-align: center; }
+        .zppto-action-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 16px;
+        }
+        .zppto-action-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 190px;
+        }
+        .zppto-action-card .btn { align-self: flex-start; }
+        @media(max-width:700px) {
+            .zppto-action-grid { grid-template-columns: 1fr; }
+        }
+
         /* === Календарно-тематичне планування === */
         .ktp-toolbar { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin:16px 0; }
         .ktp-toolbar label { color:var(--muted); font-weight:700; }
@@ -648,6 +674,17 @@
         .light-mode .methodical-table th {
             color: #111;
         }
+        img.mt-photo-fixed {
+            display: block !important;
+            width: 1200px !important;
+            height: 1000px !important;
+            max-width: 100% !important;
+            max-height: 300px !important;
+            object-fit: cover !important;
+            object-position: center !important;
+            margin: 15px auto !important;
+            border-radius: 12px;
+        }
     </style>
 </head>
 <body>
@@ -695,7 +732,13 @@
             </div>
         </div>
 
-        <a data-nav href="#empty1">Практика в ЗПО</a>
+        <div class="dropdown nested">
+            <a href="#zppto-practice">Практика у ЗП(ПТ)О ▸</a>
+            <div class="dropdown-content nested-content">
+                <a data-nav href="#zppto-practice-details">Практика у ЗП(ПТ)О</a>
+                <a data-nav href="#ktp-practice">Матеріальна карта</a>
+            </div>
+        </div>
         <a data-nav href="#empty1">Практика в ЗФПО</a>
             <div class="dropdown nested">
             <a href="#digitalcompetencies">Інформатика у ЗП(ПТ)О ▸</a>
@@ -1226,6 +1269,91 @@
             </div>
             </div>
         </section>
+        <section data-section id="zppto-practice">
+            <h2 class="section-title reveal">Практика у ЗП(ПТ)О</h2>
+            <div class="tile reveal">
+                <p class="text-block" style="text-align: justify;">
+                    Цей розділ присвячений моїй педагогічній практиці у закладі професійної освіти. Тут зібрано опис практичної діяльності, матеріали, пов’язані з підготовкою та проведенням занять, а також календарно-тематичне планування навчального курсу.
+                </p>
+            </div>
+            <div class="zppto-action-grid">
+                <div class="tile reveal zppto-action-card">
+                    <div>
+                        <h3>Практика у ЗП(ПТ)О</h3>
+                        <p class="small-note">Опис бази практики, виконаної роботи, підготовки до занять і набутого педагогічного досвіду.</p>
+                    </div>
+                    <a class="btn btn-primary" data-nav href="#zppto-practice-details">Практика у ЗП(ПТ)О</a>
+                </div>
+                <div class="tile reveal zppto-action-card">
+                    <div>
+                        <h3>Матеріальна база</h3>
+                        <p class="small-note">Всі використовувані матеріали для проведення уроків та календарно-тематичні плани груп, для яких ці уроки проводились.</p>
+                    </div>
+                    <a class="btn btn-primary" data-nav href="#ktp-practice">Матеріальна база</a>
+                </div>
+            </div>
+            <div class="tile reveal zppto-photo-tile" style="margin-top:14px;">
+            </p>
+        <img class="mt-photo-fixed"
+             src="img/title_1.jpg"
+             alt="Фото училища"
+             loading="lazy">
+            </div>
+        </section>
+
+        <section data-section id="zppto-practice-details">
+            <h2 class="section-title reveal">Практика у ЗП(ПТ)О</h2>
+            <div class="tile reveal">
+                <p class="text-block" style="text-align: justify;">
+                    Практика, яку я проходив у Вінницькому професійному коледжі цифрових технологій та підприємництва, стала важливим етапом мого професійного ставновлення як майбутнього педагога. Під час проходження практики я мав можливість ознайомитись з особливостями роботи викладачів, організацією навчального процесу та безпосередньо спробувати себе в ролі викладача та спробувати застосувати на практиці знання і навички, отримані під час навчання в університеті. </br>
+                    З перших днів перебування в коледжі я ознайомився з організацією роботи закладу, особливостями навачального процесу та діяльністю педагогічного колективу. Приємним моментом для мене стало доброзичливе ставлення з боку викладачів, які допомогли мені адаптуватись до нового середовища, надавали необхідні поради та ділились власним досвідом. Це дозволило мені краще зрозуміти специфіку роботи викладачем в закладі професійної освіти на особливості взаємодії зі студентською молоддю.
+
+                </p>
+            </div>
+
+            <div class="tile reveal zppto-photo-tile">
+            </p>
+            <img class="mt-photo-fixed"
+                 src="img/audit_1.jpg"
+                 alt="Фото аудиторії"
+                 loading="lazy">
+            <p class="mt-qr-help">Фото аудиторії</p>
+            </div>
+
+            <div class="tile reveal">
+                <p class="text-block" style="text-align: justify;">
+                    Важливою частиною практики стала підготовка та проведення навчальних занять. Під час цієї роботи я мав можливість самостійно опрацьовувати навчальний матеріал, готувати презентації, розробляти практичні завдання в нових середовищах та підбирати приклади, які б допомогли студентам краще зрозуміти матеріали теми. Я намагався на уроках більше контактувати зі студентами, заохочувати студентів до активної участі в навчальному процесі. Цей досвід допоміг мені вдосконалити навички пояснення теоретичних матеріалів, планування занять та організації роботи навчальної групи. </br>
+                Під час проходження практики окрему увагу я приділив особливостям роботи з студентами коледжу. Порівняно зі школярами, студенти мають інший рівень самостійності, власні інтереси та підходи до навчання. У процесі спілкування на уроках я намагався підтримувати доброзичливу атмосферу, заохочувати їх до висловлювань власних думок, ставити запитання та брати активну участь у виконанні завдань.
+
+                </p>
+            </div>
+
+            <div class="tile reveal zppto-photo-tile">
+            <img class="mt-photo-fixed"
+                 src="img/il_12.png"
+                 alt="Фото аудиторії"
+                 loading="lazy">
+            <p class="mt-qr-help"></p>
+            </div>
+
+            <div class="tile reveal">
+                <p class="text-block" style="text-align: justify;">
+                    Не менш важливим було спостереження за роботою досвідчених викладачів. Я звернув увагу на те, як вони організовують заняття, пояснюють складні теми, взаємодіють зі студентами та підтримують дисципліну в навчальній групі. Також я переконався, що робота викладача передбачає не лише знання свого предмету, а й постійну підготовку, відповідальність, терпіння та вміння зацікавити аудиторію.
+                </p>
+            </div>
+
+            <div class="tile reveal">
+                <h3>Підсумки практики</h3>
+                <p class="text-block" style="text-align: justify;">
+                    Практика у закладі професійної освіти допомогла мені краще зрозуміти специфіку викладання навчальних дисциплін професійного спрямування та важливість зв’язку навчального матеріалу з майбутньою діяльністю здобувачів освіти. Отриманий досвід сприяв удосконаленню навичок планування занять, добору цифрових ресурсів і підготовки практичних завдань. Цей етап став корисним кроком у формуванні моєї готовності до подальшої педагогічної діяльності.
+                </p>
+                <div class="cta-row">
+                    <a class="btn btn-primary" data-nav href="#ktp">Перейти до календарно-тематичного планування</a>
+                    <a class="btn btn-ghost" data-nav href="#zppto-practice">Назад до розділу практики</a>
+                </div>
+            </div>
+        </section>
+
         <section data-section id="empty1">
             <h2 class="section-title">Розділ в розробці</h2>
             <div class="tile">Поки що тут нічого немає...</div>
@@ -3049,9 +3177,9 @@
     </div>
 </section>
         <section data-section="" id="ktp">
-          <h2 class="section-title reveal">Календарно-тематичне планування (КТП)</h2>
+          <h2 class="section-title reveal">КТП дисципліни «Інформаційні технології»</h2>
           <div class="tile reveal">
-            <p class="text-block">Календарно-тематичне планування навчального курсу для підготовки оператора Оперативно-рятувальної служби цивільного захисту. Дати уроків можна вписати безпосередньо в таблицю.</p>
+            <p class="text-block">Календарно-тематичне планування навчального курсу «Інформаційні технології» для здобувачів освіти за професією «Оператор Оперативно-рятувальної служби цивільного захисту». Загальний обсяг — 17 годин: 9 теоретичних і 8 практичних. Дати уроків можна вписати безпосередньо в таблицю.</p>
             <div class="ktp-toolbar">
               <label for="ktp-search">Пошук теми</label>
               <input id="ktp-search" type="search" placeholder="Введіть назву теми…">
@@ -3160,6 +3288,287 @@
             <p class="small-note">Усього: 17 годин — 9 теоретичних і 8 практичних. Поле пошуку фільтрує теми таблиці.</p>
           </div>
         </section>
+
+<section data-section="" id="ktp-practice">
+    <h2 class="section-title reveal">
+        Календарно-тематичні плани та навчальні матеріали
+    </h2>
+
+    <div class="tile reveal">
+        <p class="text-block">
+            У цьому розділі зібрано календарно-тематичні плани,
+            навчально-методичні матеріали до проведених уроків інформатики
+            та розробки виховних заходів під час педагогічної практики
+            у закладі професійної освіти.
+        </p>
+    </div>
+
+    <!-- КАЛЕНДАРНО-ТЕМАТИЧНІ ПЛАНИ -->
+    <div class="ktp-material-group reveal">
+        <h3 class="ktp-material-title">Календарно-тематичні плани</h3>
+        <p class="ktp-material-description">
+            Календарно-тематичне планування навчальних дисциплін,
+            за якими здійснювалася підготовка та проведення занять.
+            Натисніть на зображення, щоб переглянути його у повному розмірі.
+        </p>
+
+        <div class="ktp-images-grid">
+
+            <article class="ktp-image-card">
+                <a href="img/ktp-informatsiini-tekhnolohii-1.png"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <img src="img/ktp-informatsiini-tekhnolohii-1.png"
+                         alt="Календарно-тематичний план дисципліни Інформаційні технології, сторінка 1"
+                         loading="lazy">
+                </a>
+                <div class="ktp-image-info">
+                    <h4>Інформаційні технології</h4>
+                    <p>Календарно-тематичний план дисципліни</p>
+                </div>
+            </article>
+
+            <article class="ktp-image-card">
+                <a href="img/ktp-informatsiini-tekhnolohii-2.png"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <img src="img/ktp-informatsiini-tekhnolohii-2.png"
+                         alt="Календарно-тематичний план дисципліни Інформаційні технології, сторінка 2"
+                         loading="lazy">
+                </a>
+                <div class="ktp-image-info">
+                    <h4>Інформаційні технології</h4>
+                    <p>Продовження календарно-тематичного плану</p>
+                </div>
+            </article>
+
+        </div>
+    </div>
+
+    <!-- МАТЕРІАЛИ ПРОВЕДЕНИХ УРОКІВ -->
+<div class="ktp-material-group reveal">
+    <h3 class="ktp-material-title">Матеріали проведених уроків</h3>
+
+    <p class="ktp-material-description">
+        Архів навчально-методичних матеріалів, презентацій,
+        планів-конспектів і практичних завдань до проведених занять.
+    </p>
+
+    <div class="ktp-documents-grid">
+        <article class="ktp-document-card">
+            <div class="ktp-document-icon">
+                <i class="fas fa-folder-open"></i>
+            </div>
+
+            <div class="ktp-document-content">
+                <h4>Архів проведених занять</h4>
+                <p>
+                    Усі матеріали проведених уроків з інформаційних
+                    технологій зібрані в одному архіві.
+                </p>
+
+                <a class="btn btn-primary"
+                   href="https://drive.google.com/drive/folders/1WX2wmTHubUK5YauYyIQl3JRGSpgoJxc7?usp=sharing"
+                   target="_blank">
+                    <i class="fas fa-folder-open"></i>
+                    Переглянути архів занять
+                </a>
+            </div>
+        </article>
+    </div>
+</div>
+
+    <!-- МАТЕРІАЛИ ВИХОВНИХ ЗАХОДІВ -->
+    <div class="ktp-material-group reveal">
+        <h3 class="ktp-material-title">Матеріали проведених виховних заходів</h3>
+        <p class="ktp-material-description">
+            Розробки, сценарії та презентації виховних заходів,
+            проведених під час педагогічної практики.
+        </p>
+
+        <div class="ktp-documents-grid">
+
+            <article class="ktp-document-card">
+                <div class="ktp-document-icon">
+                    <i class="fas fa-file-powerpoint"></i>
+                </div>
+                <div class="ktp-document-content">
+                    <h4>Гейміфікація: як комп’ютерні ігри впливають на життя</h4>
+                    <p>
+                        Презентація виховного заходу про вплив комп’ютерних
+                        ігор, використання ігрових механік та гейміфікації
+                        у повсякденному житті.
+                    </p>
+                    <a class="btn btn-primary"
+                       href="https://docs.google.com/presentation/d/1tUDeOpBFT6bW_cN8GDpCZZA-Tv_7xOqm/edit?usp=sharing&ouid=102935969810439934512&rtpof=true&sd=true"
+                       target="_blank">
+                        Переглянути презентацію
+                    </a>
+                    <a class="btn btn-primary"
+                       href="https://docs.google.com/document/d/1KTryFR-r3qCfxtcsDUwrf-iPwHV1C5pY/edit?usp=sharing&ouid=102935969810439934512&rtpof=true&sd=true"
+                       target="_blank">
+                        Сценарій заходу
+                    </a>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<style>
+/* Загальні блоки розділу */
+#ktp-practice .ktp-material-group {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: var(--radius);
+    background: rgba(255,255,255,0.03);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.22);
+}
+
+#ktp-practice .ktp-material-title {
+    margin-bottom: 10px;
+    font-size: 1.45rem;
+    font-weight: 700;
+}
+
+#ktp-practice .ktp-material-description {
+    margin-bottom: 22px;
+    line-height: 1.7;
+    opacity: 0.85;
+}
+
+/* Зображення КТП */
+#ktp-practice .ktp-images-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+}
+
+#ktp-practice .ktp-image-card {
+    overflow: hidden;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.025);
+    border: 1px solid rgba(255,255,255,0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#ktp-practice .ktp-image-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+#ktp-practice .ktp-image-card a {
+    display: block;
+    overflow: hidden;
+    background: #f1f1f1;
+}
+
+#ktp-practice .ktp-image-card img {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+#ktp-practice .ktp-image-card:hover img {
+    transform: scale(1.025);
+}
+
+#ktp-practice .ktp-image-info {
+    padding: 16px;
+}
+
+#ktp-practice .ktp-image-info h4 {
+    margin: 0 0 7px;
+    font-size: 1.05rem;
+}
+
+#ktp-practice .ktp-image-info p {
+    margin: 0;
+    font-size: 0.92rem;
+    opacity: 0.8;
+}
+
+/* Картки матеріалів уроків і виховних заходів */
+#ktp-practice .ktp-documents-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+#ktp-practice .ktp-document-card {
+    display: flex;
+    gap: 17px;
+    align-items: flex-start;
+    padding: 22px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.025);
+    border: 1px solid rgba(255,255,255,0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#ktp-practice .ktp-document-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+#ktp-practice .ktp-document-icon {
+    flex: 0 0 45px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: var(--accent, #6366f1);
+    color: white;
+    font-size: 21px;
+}
+
+#ktp-practice .ktp-document-content {
+    min-width: 0;
+}
+
+#ktp-practice .ktp-document-content h4 {
+    margin: 0 0 10px;
+    font-size: 1.08rem;
+    line-height: 1.4;
+}
+
+#ktp-practice .ktp-document-content p {
+    margin: 0 0 15px;
+    line-height: 1.6;
+    font-size: 0.94rem;
+}
+
+#ktp-practice .ktp-document-content .btn {
+    display: inline-block;
+    margin: 4px 5px 4px 0;
+    text-decoration: none;
+}
+
+/* Узгодження карток зі світлою темою сайту */
+.light-mode #ktp-practice .ktp-material-group,
+.light-mode #ktp-practice .ktp-image-card,
+.light-mode #ktp-practice .ktp-document-card {
+    background: rgba(0,0,0,0.03);
+    border-color: rgba(0,0,0,0.10);
+    color: var(--white);
+}
+
+@media (max-width: 600px) {
+    #ktp-practice .ktp-document-card {
+        flex-direction: column;
+    }
+
+    #ktp-practice .ktp-image-card img {
+        height: 280px;
+    }
+}
+</style>
+
     </main>
     <footer style="
   display: flex;
